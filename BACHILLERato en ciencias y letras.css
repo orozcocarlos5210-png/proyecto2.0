@@ -1,0 +1,172 @@
+
+.pagina-ciencias {
+    background-color: #f8f7f2;
+}
+
+
+/* PORTADA */
+
+.portada-ciencias {
+    background: linear-gradient(135deg, #5b3a29, #a67c52);
+
+    color: white;
+
+    min-height: 450px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+}
+
+.contenido-portada {
+    max-width: 800px;
+}
+
+.icono-carrera {
+    font-size: 75px;
+    margin-bottom: 20px;
+}
+
+.portada-ciencias h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.portada-ciencias p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+
+
+.descripcion-ciencias {
+    padding: 70px 10%;
+    background-color: white;
+}
+
+.texto-descripcion {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.texto-descripcion h2 {
+    color: #5b3a29;
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.texto-descripcion p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+.areas-ciencias {
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.areas-ciencias h2 {
+    color: #5b3a29;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.contenedor-materias {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+
+.materia {
+    background-color: white;
+
+    padding: 30px 20px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.10);
+
+    transition: 0.3s;
+}
+
+.materia:hover {
+    transform: translateY(-8px);
+}
+
+.materia div {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.materia h3 {
+    color: #5b3a29;
+    margin-bottom: 12px;
+}
+
+.materia p {
+    color: #555;
+    line-height: 1.6;
+}
+
+
+.frase-ciencias {
+    background-color: #5b3a29;
+    color: white;
+
+    text-align: center;
+
+    padding: 70px 20px;
+}
+
+.frase-ciencias h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.frase-ciencias p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+
+
+@media (max-width: 900px) {
+
+    .contenedor-materias {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .contenedor-materias {
+        grid-template-columns: 1fr;
+    }
+
+    .portada-ciencias h1 {
+        font-size: 35px;
+    }
+
+}

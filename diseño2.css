@@ -1,0 +1,207 @@
+
+
+.pagina-alimentos {
+    background-color: #fff8f0;
+}
+
+
+
+.portada-alimentos {
+    min-height: 450px;
+
+    background: linear-gradient(
+        135deg,
+        #7a3e12,
+        #d47724
+    );
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+}
+
+.contenido-portada-alimentos {
+    max-width: 850px;
+}
+
+.icono-alimentos {
+    font-size: 75px;
+    margin-bottom: 20px;
+}
+
+.portada-alimentos h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.portada-alimentos p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+
+
+.descripcion-alimentos {
+    background-color: white;
+
+    padding: 70px 10%;
+}
+
+.texto-alimentos {
+    max-width: 900px;
+    margin: auto;
+
+    text-align: center;
+}
+
+.texto-alimentos h2 {
+    color: #7a3e12;
+
+    font-size: 35px;
+
+    margin-bottom: 25px;
+}
+
+.texto-alimentos p {
+    color: #555;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    margin-bottom: 15px;
+}
+
+
+.areas-alimentos {
+    padding: 70px 7%;
+
+    text-align: center;
+
+    background-color: #fff8f0;
+}
+
+.areas-alimentos h2 {
+    color: #7a3e12;
+
+    font-size: 36px;
+
+    margin-bottom: 40px;
+}
+
+
+
+.contenedor-alimentos {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+
+.tarjeta-alimento {
+    background-color: white;
+
+    padding: 30px 20px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.10);
+
+    transition: 0.3s;
+}
+
+.tarjeta-alimento:hover {
+    transform: translateY(-8px);
+}
+
+.icono-tarjeta {
+    font-size: 45px;
+
+    margin-bottom: 15px;
+}
+
+.tarjeta-alimento h3 {
+    color: #7a3e12;
+
+    margin-bottom: 12px;
+}
+
+.tarjeta-alimento p {
+    color: #555;
+
+    line-height: 1.6;
+}
+
+
+
+.frase-alimentos {
+    background-color: #7a3e12;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 70px 20px;
+}
+
+.frase-alimentos h2 {
+    font-size: 35px;
+
+    margin-bottom: 15px;
+}
+
+.frase-alimentos p {
+    max-width: 700px;
+
+    margin: auto;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+}
+
+
+
+.volver {
+    text-align: center;
+
+    padding: 50px 20px;
+}
+
+
+
+@media (max-width: 900px) {
+
+    .contenedor-alimentos {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .contenedor-alimentos {
+        grid-template-columns: 1fr;
+    }
+
+    .portada-alimentos h1 {
+        font-size: 35px;
+    }
+
+}
